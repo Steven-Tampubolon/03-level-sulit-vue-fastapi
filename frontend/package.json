@@ -1,0 +1,8 @@
+{
+  "name": "field-service-portal",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {"dev": "vite --host 0.0.0.0 --port 5174", "build": "vue-tsc -b && vite build"},
+  "dependencies": {"vue": "^3.4.35"},
+  "devDependencies": {"@vitejs/plugin-vue": "^5.1.2", "typescript": "^5.5.4", "vite": "^5.3.5", "vue-tsc": "^2.0.29"}
+}
